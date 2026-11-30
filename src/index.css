@@ -138,6 +138,12 @@ nav a.active {
     flex-shrink: 0;
 }
 
+@media (max-width: 40rem) {
+    .about {
+        flex-direction: column;
+    }
+}
+
 /* === Use user preferred color scheme === */
 @media (prefers-color-scheme: dark) {
     body {
