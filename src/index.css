@@ -142,6 +142,11 @@ nav a.active {
     .about {
         flex-direction: column;
     }
+
+    nav a {
+        padding: 0.5rem 0.25rem;
+        font-size: 0.9rem;
+    }
 }
 
 /* === Use user preferred color scheme === */
