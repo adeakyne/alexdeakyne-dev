@@ -7,7 +7,8 @@ type PatentProps = {
 function Patent(props: PatentProps) {
     return (
         <li>
-            {props.url ? <a href={props.url}>{props.title}</a> : props.title}, {props.number}
+            {props.url ? <a href={props.url}>{props.title}</a> : props.title},{" "}
+            {props.number}
         </li>
     )
 }

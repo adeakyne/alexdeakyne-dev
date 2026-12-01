@@ -7,20 +7,20 @@ type TalkGroupProps = {
 }
 
 function TalkGroup(props: TalkGroupProps) {
-    return(
+    return (
         <>
-        <h3>{props.heading}</h3>
-        <ol>
-        {props.talks.map(talk => 
-            <Talk
-            key={talk.title}
-            title={talk.title}
-            event={talk.event}
-            location={talk.location}
-            year={talk.year}
-            />
-        )}
-        </ol>
+            <h3>{props.heading}</h3>
+            <ol>
+                {props.talks.map((talk) => (
+                    <Talk
+                        key={talk.title}
+                        title={talk.title}
+                        event={talk.event}
+                        location={talk.location}
+                        year={talk.year}
+                    />
+                ))}
+            </ol>
         </>
     )
 }

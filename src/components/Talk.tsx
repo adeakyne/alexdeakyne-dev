@@ -9,8 +9,7 @@ function Talk(props: TalkProps) {
     return (
         <li>
             {props.title}, <em>{props.event}</em>
-            {props.location ? `, ${props.location}` : null}
-            , {props.year}
+            {props.location ? `, ${props.location}` : null}, {props.year}
         </li>
     )
 }

@@ -1,17 +1,17 @@
-import Patent from './Patent.tsx'
-import { patents } from '../data/patents.ts'
+import Patent from "./Patent.tsx"
+import { patents } from "../data/patents.ts"
 
-function Patents () {
+function Patents() {
     return (
         <section>
             <h2>Patents</h2>
             <ol>
-                {patents.map(pat => (
+                {patents.map((pat) => (
                     <Patent
-                    key={pat.number}
-                    title={pat.title}
-                    number={pat.number}
-                    url={pat.url}
+                        key={pat.number}
+                        title={pat.title}
+                        number={pat.number}
+                        url={pat.url}
                     />
                 ))}
             </ol>

@@ -1,4 +1,4 @@
-import type {EducationData} from "../data/education";
+import type { EducationData } from "../data/education"
 
 function Degree(props: EducationData) {
     return (
@@ -7,6 +7,7 @@ function Degree(props: EducationData) {
             <em>{props.thesis ? `, ${props.thesis}` : null}</em>,{" "}
             {props.university}, {props.year}
         </li>
-    )}
+    )
+}
 
 export default Degree

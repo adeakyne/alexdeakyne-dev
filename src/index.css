@@ -1,11 +1,24 @@
 /* 1. RESET: make width include padding + border (see box model) */
-*, *::before, *::after {
+*,
+*::before,
+*::after {
     box-sizing: border-box;
 }
 
 /* base styling for body elements that everything can overwrite if they want */
 body {
-    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    font-family:
+        system-ui,
+        -apple-system,
+        BlinkMacSystemFont,
+        "Segoe UI",
+        Roboto,
+        Oxygen,
+        Ubuntu,
+        Cantarell,
+        "Open Sans",
+        "Helvetica Neue",
+        sans-serif;
     line-height: 1.6;
     color: #4e4e4e;
     background: rgb(203, 202, 202);
@@ -13,7 +26,9 @@ body {
 }
 
 /* main definition for how we want everything in header main and footer unless overriden elsewhere */
-header, main, footer {
+header,
+main,
+footer {
     max-width: 64rem;
     padding: 0 1rem;
     margin: 0 auto;
@@ -62,46 +77,46 @@ footer {
 
 /* The toolbar: a row of tabs */
 nav {
-    display: flex;              /* children line up in a row */
-    padding: 0.5rem;            /* space between the bar's edge and the tabs */
-    margin: 1.5rem 0;           /* space above and below the bar */
-    background: #b9b8b8;        /* a step darker than the page */
-    border-radius: 8px;         /* rounded corners on the bar */
+    display: flex; /* children line up in a row */
+    padding: 0.5rem; /* space between the bar's edge and the tabs */
+    margin: 1.5rem 0; /* space above and below the bar */
+    background: #b9b8b8; /* a step darker than the page */
+    border-radius: 8px; /* rounded corners on the bar */
 }
 
 /* Each tab: stretches to an equal share of the bar */
 nav a {
-    flex: 1;                    /* each tab grows to take an equal share of the space */
-    text-align: center;         /* keep each label centered within its wider tab */
-    padding: 0.5rem 1rem;       /* comfortable clickable area */
-    color: #333333;             /* dark text instead of link blue */
+    flex: 1; /* each tab grows to take an equal share of the space */
+    text-align: center; /* keep each label centered within its wider tab */
+    padding: 0.5rem 1rem; /* comfortable clickable area */
+    color: #333333; /* dark text instead of link blue */
     text-decoration: none;
 }
 
 /* Divider line on the left of every tab except the first */
 nav a + a {
-    border-left: 1px solid #a3a2a2;   /* divider a little darker than the bar */
+    border-left: 1px solid #a3a2a2; /* divider a little darker than the bar */
 }
 
 /* Feedback when the mouse is over a tab */
 nav a:hover {
-    background: #aaa9a9;        /* hover a little darker again */
-    text-decoration: none;      /* no underline on tabs */
+    background: #aaa9a9; /* hover a little darker again */
+    text-decoration: none; /* no underline on tabs */
 }
 
 /* The tab for the page we're currently on */
 nav a.active {
-    background: #9b9a9a;        /* clearly darker than the bar and the hover */
-    color: #111111;             /* near-black text */
-    font-weight: 600;           /* semi-bold, so it stands out beyond color alone */
+    background: #9b9a9a; /* clearly darker than the bar and the hover */
+    color: #111111; /* near-black text */
+    font-weight: 600; /* semi-bold, so it stands out beyond color alone */
 }
 
 /* The list becomes a row of equal blocks */
 .link-cards {
-    display: flex;              /* items side by side */
-    gap: 1rem;                  /* space between the blocks */
-    list-style: none;           /* remove the bullet points */
-    padding: 0;                 /* remove the list's default left indent */
+    display: flex; /* items side by side */
+    gap: 1rem; /* space between the blocks */
+    list-style: none; /* remove the bullet points */
+    padding: 0; /* remove the list's default left indent */
     margin: 1rem 0;
 }
 
@@ -112,11 +127,11 @@ nav a.active {
 
 /* The clickable block itself */
 .link-cards a {
-    display: block;             /* make the WHOLE box clickable, not just the text */
+    display: block; /* make the WHOLE box clickable, not just the text */
     text-align: center;
     padding: 1rem;
-    background: #b9b8b8;        /* same gray as the nav bar */
-    border: 1px solid #a3a2a2;  /* same as the nav's dividers */
+    background: #b9b8b8; /* same gray as the nav bar */
+    border: 1px solid #a3a2a2; /* same as the nav's dividers */
     border-radius: 8px;
     color: #333333;
     font-weight: 600;
@@ -124,14 +139,14 @@ nav a.active {
 }
 
 .link-cards a:hover {
-    background: #aaa9a9;        /* same hover gray as the nav */
+    background: #aaa9a9; /* same hover gray as the nav */
     text-decoration: none;
 }
 
 .about {
     display: flex;
     gap: 2rem;
-    align-items: center;        /* photo vertically centered against the text */
+    align-items: center; /* photo vertically centered against the text */
 }
 
 .about img {
@@ -152,50 +167,50 @@ nav a.active {
 /* === Use user preferred color scheme === */
 @media (prefers-color-scheme: dark) {
     body {
-        background: #121212;    /* near-black page background */
-        color: #e0e0e0;         /* light gray body text (softer than pure white) */
+        background: #121212; /* near-black page background */
+        color: #e0e0e0; /* light gray body text (softer than pure white) */
     }
 
     a {
-        color: #8ab4f8;         /* light blue links, distinct from the text color */
+        color: #8ab4f8; /* light blue links, distinct from the text color */
     }
 
     .tagline {
-        color: #a0a0a0;         /* muted gray, secondary text */
+        color: #a0a0a0; /* muted gray, secondary text */
     }
 
     h2 {
-        border-bottom-color: #333333;   /* subtle divider that shows up on dark */
+        border-bottom-color: #333333; /* subtle divider that shows up on dark */
     }
 
     footer {
-        border-top-color: #333333;      /* same subtle divider for the footer */
+        border-top-color: #333333; /* same subtle divider for the footer */
         color: #a0a0a0;
     }
 
     nav {
-        background: #1e1e1e;   /* dark bar, slightly lighter than the page */
+        background: #1e1e1e; /* dark bar, slightly lighter than the page */
     }
 
     nav a {
-        color: #e0e0e0;         /* light tab text */
+        color: #e0e0e0; /* light tab text */
     }
 
     nav a + a {
-        border-left-color: #3a3a3a;     /* faint divider, visible on dark */
+        border-left-color: #3a3a3a; /* faint divider, visible on dark */
     }
 
     nav a:hover {
-        background: #333333;    /* hover box visible on dark */
+        background: #333333; /* hover box visible on dark */
     }
-    
+
     nav a.active {
-        background: #3d3d3d;    /* clearly lighter than the dark bar */
+        background: #3d3d3d; /* clearly lighter than the dark bar */
         color: #ffffff;
     }
-    
+
     .link-cards a {
-        background: #1e1e1e;    /* same as the dark nav bar */
+        background: #1e1e1e; /* same as the dark nav bar */
         border-color: #3a3a3a;
         color: #e0e0e0;
     }
